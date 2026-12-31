@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Expense Manager Dashboard</h1>
+    <p>By Pavin | II B.Sc. IT</p>
+
+    <section class="summary">
+      <div>Income <strong id="income">₹0.00</strong></div>
+      <div>Expenses <strong id="expense">₹0.00</strong></div>
+      <div>Balance <strong id="balance">₹0.00</strong></div>
+    </section>
+
+    <section class="box">
+      <h2>Add Transaction</h2>
+      <form id="transactionForm">
+        <label for="description">Description</label>
+        <input id="description" placeholder="e.g. Lunch" maxlength="60" required>
+        <label for="amount">Amount (₹)</label>
+        <input id="amount" type="number" min="0.01" step="0.01" placeholder="e.g. 100" required>
+        <label for="type">Type</label>
+        <select id="type"><option value="expense">Expense</option><option value="income">Income</option></select>
+        <button type="submit">Add Transaction</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="box">
+      <h2>Transactions</h2>
+      <ul id="transactions"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

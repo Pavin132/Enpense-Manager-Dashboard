@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f2f5f9; color: #222; margin: 0; }
+main { max-width: 650px; margin: 30px auto; padding: 15px; }
+h1 { color: #2457a5; margin-bottom: 5px; }
+h2 { font-size: 20px; }
+.summary { display: flex; gap: 10px; margin: 20px 0; }
+.summary div, .box { background: white; border-radius: 8px; padding: 16px; }
+.summary div { flex: 1; text-align: center; }
+strong { display: block; margin-top: 10px; font-size: 20px; }
+.box { margin-bottom: 15px; }
+label { display: block; margin-top: 12px; }
+input, select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #aaa; border-radius: 4px; }
+button { padding: 9px 12px; background: #2457a5; color: white; border: none; border-radius: 4px; cursor: pointer; }
+form button { margin-top: 15px; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #e5a800; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #ddd; }
+li span { overflow-wrap: anywhere; }
+li button { background: #ad3030; }
+@media (max-width: 450px) { .summary { flex-direction: column; } main { margin: 10px auto; } }
